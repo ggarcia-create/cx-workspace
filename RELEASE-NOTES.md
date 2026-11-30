@@ -1,3 +1,9 @@
+# CX Workspace 0.10.39
+
+- Acelera la revisión de expedientes desde Sheets al evitar reescribir fórmulas y validaciones en cada actualización.
+- Limita la consulta automática de filas seleccionadas al módulo de Carga desde Sheets.
+- Indica cuando no hay filas seleccionadas para revisión.
+
 # CX Workspace 0.10.38
 
 - Rediseña el reporte con indicadores visuales de ventas, reclamos, ejecución y mitigación.
