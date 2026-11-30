@@ -1,3 +1,9 @@
+# CX Workspace 0.10.38
+
+- Rediseña el reporte con indicadores visuales de ventas, reclamos, ejecución y mitigación.
+- Incorpora la tendencia mensual de las tasas y gráficos de motivos, canales, áreas, equipos y lotes.
+- Reduce el texto y agrega explicaciones breves; el PDF mantiene el mismo diseño y no calcula tasas por lote sin volumen vendido.
+
 # CX Workspace 0.10.37
 
 - Reorganiza el dashboard en tarjetas de gráficas con el mismo espaciado, escala y leyendas legibles.
